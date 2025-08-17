@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<thml lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>omikuji</title>
+    </head>
+    <body>
+        <h2>おみくじを引きましょう！</h2>
+        <br>
+        <h3>あなたの結果は...</h3>
+        <h1><div id="omikuji">ここに表示</div></h1>
+        <button onclick="omikujidraw()">おみくじを引く</button>
+    <script>
+    var omikuji=new Array("大吉","中吉","小吉","凶","昭和基地","中吉","小吉","小吉");
+
+    function omikujidraw(){
+        var number1=Math.random();
+        var number2=number1*8;
+        var num=Math.floor(number2);
+        var message=omikuji[num];
+        var object=document.getElementById("omikuji");
+        object.innerText=message;
+    }
+    </script>
+    </body>
+</thml>
